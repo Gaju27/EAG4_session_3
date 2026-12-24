@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "AlphaScout",
+  "short_name": "AlphaScout",
+  "version": "0.2.0",
+  "description": "AI stock research agent \u2014 news, prices, and movement insights.",
+  "action": {
+    "default_title": "AlphaScout"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "sidePanel"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8000/*",
+    "http://localhost:8000/*"
+  ],
+  "commands": {
+    "open-side-panel": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y"
+      },
+      "description": "Open AlphaScout side panel"
+    }
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAi6I7oepfhR37130AOUc670I6LYYls2JMWdGyZ3299oCyail7/18Y6VMGb7IbkFpN/dq8uxhROLL+mZ5NCVGWWxQd7ysT0ZrKK8zFLR1D8rjrdOJUeyqlTqsX/dz05Odfpe3XhDhF8gmjJbE7xpicv7fo5Lz7WB+dTfTHGxknx4Zh8TpioWlbduEqVmvV7AwY/s0MLRbaA8Vp2jFs4O3tVPV3XK1JJMWrhFIReF6lma140DPB83jkSSObiPQIJyN2fuquqWExGZggwpJNhTSg42+fpbQIliFIuYlAFTwk2KEQXAKgigZ5AGHtXzXhGJuUR+UtQ+twPjdoRqbHD7MXJwIDAQAB"
+}
